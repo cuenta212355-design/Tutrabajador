@@ -1,0 +1,10 @@
+{
+  "name": "family-glock-pesca",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Panel online + sistema de keys de un solo uso (Vercel + Upstash Redis)",
+  "dependencies": {
+    "@upstash/redis": "^1.34.3"
+  },
+  "engines": { "node": ">=18" }
+}

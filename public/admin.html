@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07080d">
+  <title>FAMILY GLOCK // KEY GENERATOR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid"></div><div class="orb orb-a"></div><div class="orb orb-b"></div><div class="noise"></div>
+
+  <div id="login" class="gate hidden">
+    <form id="loginForm" class="gate-card">
+      <div class="brand-mark">FG</div>
+      <h2>Admin</h2>
+      <input id="pass" type="password" class="admin-input" style="text-align:center" placeholder="Contraseña" autocomplete="current-password">
+      <button class="primary btn" type="submit">ENTRAR</button>
+      <small id="loginMsg"></small>
+    </form>
+  </div>
+
+  <main id="panel" class="admin-wrap" hidden>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">FG</div>
+        <div><h1>KEY GENERATOR</h1><p>ADMIN <span id="count"></span></p></div>
+      </div>
+      <button id="logout" class="ghost btn">SALIR</button>
+    </header>
+
+    <section class="card">
+      <h3>Generar keys</h3>
+      <div class="row">
+        <input id="note" class="admin-input" placeholder="Nota (ej: cliente Juan)" maxlength="60">
+        <input id="qty" class="admin-input num" type="number" min="1" max="100" value="1">
+        <button id="gen" class="primary btn">GENERAR</button>
+      </div>
+      <div id="out" class="out" hidden></div>
+      <div id="outActions" class="row" style="margin-top:10px" hidden>
+        <button id="copyAll" class="mini">Copiar todas</button>
+        <button id="dl" class="mini">Descargar .txt</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Todas las keys</h3>
+      <div class="tbl-scroll">
+        <table>
+          <thead><tr><th>KEY</th><th>NOTA</th><th>ESTADO</th><th>PC</th><th>CREADA</th><th>ACTIVADA</th><th></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
